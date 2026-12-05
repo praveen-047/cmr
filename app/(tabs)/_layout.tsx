@@ -21,6 +21,18 @@ const TabsRoot = () => {
     >
 
       <Tabs.Screen
+        name="sales"
+        options={{
+          title: "Sales",
+          tabBarActiveTintColor: "#19b119",
+          tabBarInactiveTintColor: "gray",
+          tabBarIcon: ({ color, size }) => (
+            <Octicons name="graph" color={color} size={size} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
         name="stocks"
         options={{
           title: "Stocks",
@@ -51,22 +63,6 @@ const TabsRoot = () => {
           tabBarInactiveTintColor: "gray",
           tabBarIcon: ({ color, size }) => (
             <Octicons name="people" color={color} size={size} />
-          ),
-        }}
-      />
-      
-      
-
-      
-
-      <Tabs.Screen
-        name="sales"
-        options={{
-          title: "Sales",
-          tabBarActiveTintColor: "#19b119",
-          tabBarInactiveTintColor: "gray",
-          tabBarIcon: ({ color, size }) => (
-            <Octicons name="graph" color={color} size={size} />
           ),
         }}
       />
